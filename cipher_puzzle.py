@@ -1,3 +1,4 @@
+from escape_puzzle import EscapePuzzle
 
 class CipherPuzzle(EscapePuzzle):
     def __init__(self):
