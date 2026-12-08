@@ -1,8 +1,3 @@
-from game_system import (
-    view_progress,
-    solve_current_puzzle,
-    view_attempts
-)
 
 
 def main():
@@ -40,7 +35,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-
-

@@ -26,6 +26,8 @@ class EscapePuzzle(ABC):#escape puzzle base class
     def is_locked_out(self):#checking if puzzle attempts are 3
         if self.__attempts == 3:
             return True
+        else:
+            return False
 
     @abstractmethod
     def display_puzzle(self):#abstract method
