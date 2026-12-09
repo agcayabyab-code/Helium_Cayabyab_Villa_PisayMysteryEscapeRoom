@@ -1,7 +1,7 @@
-
+from game_system import view_progress, solve_current_puzzle, view_attempts
 
 def main():
-
+    # Keep showing the menu until the user chooses to exit
     while True:
 
         print("\n====================================")
@@ -13,8 +13,10 @@ def main():
         print("4. Exit Game")
         print("====================================")
 
-        choice = input("Enter your choice: ").strip()
+        # Get user's menu selection and remove extra spaces
+        choice = input("Enter your choice: ").replace(" ", "")
 
+        # Run the corresponding function based on the user's choice
         if choice == "1":
             view_progress()
 
@@ -27,11 +29,12 @@ def main():
         elif choice == "4":
             print("\nThank you for playing!")
             print("The laboratory session has ended.")
-            break
+            break   # Exit the loop to end the game
 
         else:
+            # Handle invalid menu inputs
             print("\nInvalid choice. Please try again.")
 
-
+# Run the main program if this file is executed directly
 if __name__ == "__main__":
     main()

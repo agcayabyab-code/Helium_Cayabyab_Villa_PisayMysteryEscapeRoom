@@ -1,3 +1,6 @@
+from cipher_puzzle import CipherPuzzle
+from logic_puzzle import LogicPuzzle
+from code_vault import CodeVault
 
 # Create puzzle objects
 cipher_terminal = CipherPuzzle()
@@ -13,11 +16,12 @@ escape_puzzles = [
 
 
 def run_puzzle(puzzle):
-
+    # Display the puzzle instructions and clues
     puzzle.display_puzzle()
 
     user_answer = input("\nEnter your answer: ")
 
+    # Check the user's answer and get the result (True for correct, False for incorrect)
     result = puzzle.check_answer(user_answer)
 
     if result:
