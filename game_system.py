@@ -1,4 +1,5 @@
 
+
 # Create puzzle objects
 cipher_terminal = CipherPuzzle()
 logic_console = LogicPuzzle()
