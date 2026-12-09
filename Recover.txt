@@ -1,2 +1,2 @@
 Hi. I am a file. Please delete me. We will meet again when you recover me.
-Hello. This is a line. Edit me. Find this original version, then you can rest.
+Edited line for rollback test
