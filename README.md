@@ -35,5 +35,5 @@ This program demonstrates the five core pillars of Object-Oriented Programming:
 
 ## Developers & Contributions
 * **Section:** 9-Helium
-* **Developer A - Cayabyag, Andy:** 
-* **Developer B - Villa, Krisha Therese :** 
+* **Developer A - Cayabyag, Andy: Made Parent Class, Logic Puzzle, Cipher Puzzle, and the repository, aswell as feature puzzle classes branch** 
+* **Developer B - Villa, Krisha Therese: Made Code Vault, Game system and Main, as well at feature escape system branch** 
