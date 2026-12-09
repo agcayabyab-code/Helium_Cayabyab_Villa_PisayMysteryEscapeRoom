@@ -21,7 +21,7 @@ class CodeVault(EscapePuzzle):
             return False
 
         # clean up spaces from the player's input
-        user_answer = user_answer.strip()
+        user_answer = user_answer.strip().upper()
 
         # Reject the answer immediately if it is not a 4-digit number
         if len(user_answer) != 4 or not user_answer.isdigit():
